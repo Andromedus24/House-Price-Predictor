@@ -4,8 +4,6 @@ This project uses **Linear Regression** to predict house prices in California ba
 
 ## 📘 About the Project
 
-This is my first machine learning project built during the **Complete Machine Learning and Data Science Course** by **Priya Bhatia Ma’am** from **GeeksforGeeks**.
-
 The main goal is to:
 - Understand data preprocessing
 - Build and train a regression model
